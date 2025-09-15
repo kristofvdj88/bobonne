@@ -1,0 +1,40 @@
+---
+import { GrContact, GrCalendar , GrHome, GrDeliver, GrCheckboxSelected   } from 'react-icons/gr';
+
+const features = [
+  { icon: GrContact, title: 'Vraag uw gratis & vrijblijvende plaatsbezoek aan' },
+  { icon: GrCalendar, title: 'Wij bezorgen u een gratis offerte. Indien akkoord kunnen we snel een afspraak inplannen.' },
+  { icon: GrHome, title: 'Wij zorgen voor een zorgvuldige en efficiënte aanpak van uw inboedel. Leegmaken, afvalverwerking, etc laat dat maar aan ons over!' },
+  { icon: GrDeliver, title: 'Wij leveren een snelle en betrouwbare service inclusief verhuiswagen, afvalcontainers, parkeer signalisatie en verhuislift.' },
+  { icon: GrCheckboxSelected, title: 'Wij zorgen voor een zorgvuldige afhandeling van uw inboedel' },
+];
+
+---
+
+<section class="bg-green-700 py-20 text-white text-center">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-serif font-bold mb-4">Onze werking</h2>
+    <p class="text-xl mb-12 max-w-2xl mx-auto">
+      Boedelruimers Bobonne biedt een zorgeloze en efficiënte aanpak voor inboedel opruiming en huis leegmaken.
+    </p>
+
+    <div class="bg-white text-green-700 rounded-lg shadow-lg p-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
+        {features.map((feature) => (
+          <div class="flex flex-col items-center">
+            <feature.icon className="w-16 h-16 mb-4" />
+            <p class="text-sm font-semibold">{feature.title}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <p class="text-xl mt-12 mb-8 max-w-2xl mx-auto">
+      Klaar om te zien hoe wij uw inboedel opruiming en huis leegmaken eenvoudig en stressvrij kunnen maken?
+    </p>
+
+    <a href="#contact" class="inline-block bg-white text-green-700 font-bold py-3 px-8 rounded-full hover:bg-green-100 transition duration-300">
+      Vraag een gratis offerte aan
+    </a>
+  </div>
+</section>

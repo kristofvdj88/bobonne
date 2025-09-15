@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import impactImage from '../assets/over-ons.jpg';
+---
+
+<section id="over-ons" class="bg-white py-20">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-1/2">
+        <Image 
+          src={impactImage} 
+          alt="Grandmother and granddaughter laughing together while playing on the grass" 
+          class="rounded-lg shadow-xl w-full"
+          width={600}
+          height={400}
+        />
+      </div>
+      <div class="md:w-1/2">
+        <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-6">
+          Wie zijn wij?
+        </h2>
+        <p class="text-xl text-gray-700">
+      Boedelruimers Bobonne, gevestigd in Grobbendonk, wordt sind 2019 getrokken door <b>Christophe Van De Jonckheren</b> en is een professioneel opruimbedrijf met meer dan 5 jaar ervaring in het vak. Wij bieden een zorgeloze en efficiënte aanpak voor inboedel opruiming en huizen leegmaken. Talloze tevreden klanten gingen u al voor! Onze missie is om het opruimen van inboedels en het leegmaken van huizen eenvoudig en stressvrij te maken. <br/><br/>Met jarenlange ervaring en een toegewijd team, zorgen wij voor een snelle, efficiënte en milieuvriendelijke service. Wij nemen de volledige verantwoordelijkheid voor het proces, van het inventariseren van de inboedel tot de uiteindelijke afvoer en recycling. Uw tevredenheid en gemoedsrust staan bij ons centraal.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
